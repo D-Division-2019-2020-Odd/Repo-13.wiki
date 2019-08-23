@@ -1,3 +1,7 @@
 # 1.CAPTAIN AMERICA
 ## 2.CAPTAIN MARVEL
-![CAPTAIN MARVEL](C:\Users\DEEPAK\Downloads)
+|SN|NAME OF AVENGER|STRONGEST PERCENTAGE|
+|--|--|--|
+|1|HULK|95%|
+|2|THOR|98%|
+``C:\Users\DEEPAK\Downloads\06captain-marvel1.jpg``
