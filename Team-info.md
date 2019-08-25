@@ -1,1 +1,0 @@
-about our team
