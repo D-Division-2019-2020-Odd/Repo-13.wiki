@@ -47,6 +47,7 @@ Mechanical components -
 
 1. Gear motor : A gear motor is a specific type of electrical motor that is designed to produce high torque while 
 maintaining a low horsepower , or low speed, motor output . Gear motors can be found in many different applications , and are probably used in many devices in your home .
+![gearmotor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/gearmotor.jfif)
 
 
 
