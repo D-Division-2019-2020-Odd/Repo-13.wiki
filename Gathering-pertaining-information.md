@@ -20,11 +20,11 @@ bottles then, moving on a conveyor belt, moving between two belts that move at a
    4) DIY projects -  [Net source 3](https://www.instructables.com/id/How-to-Bottle-Homemade-Brew/)
 
    5) Components and subcomponents -
-|Electrical components|Mechanical components |
+| Electrical components| Mechanical components |
 |--|--|
-|Adrino board|Nuts and bolts|
-|Stepper motor|Linkages|
-|Servo motors|
+| Adrino board| Nuts and bolts|
+| Stepper motor| Linkages|
+| Servo motors|
 
 
 
