@@ -7,5 +7,9 @@ bottles then, moving on a conveyor belt, moving between two belts that move at a
    1) Youtube vedios - [Vedio 1](https://www.youtube.com/watch?v=Z68ClAJeXmg&feature=youtu.be)
                         [Vedio 2](https://www.youtube.com/watch?v=FcOKZ8YvueA)
                         [Vedio 3](https://www.youtube.com/watch?v=gQdrkoLHAHA)
+   
+   2) Internet sources - [Net source 1](https://patents.google.com/patent/US3905177)
+                         [Net source 2](http://lazarcapper.com/Support/Guide/Capping)
+
 
 
