@@ -20,7 +20,7 @@ bottles then, moving on a conveyor belt, moving between two belts that move at a
  * Components and subcomponents ---
 
 Electrical components -
-1. Adrino board 
+1. Arduino board 
 1. Stepper motor
 1. Servo motors
 1. Resistors 
@@ -33,7 +33,7 @@ Mechanical components -
 
 ### Mechanism and working of parts - 
 
-1. Adrino board : Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.
+1. Arduino board : Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.
 
 1. Stepper Motor : A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps .
 
