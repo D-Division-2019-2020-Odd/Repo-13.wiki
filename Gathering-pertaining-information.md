@@ -40,7 +40,7 @@ Mechanical components -
 ![stepper motor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/steppermotor.jfif)
 
 1. Servo Motors : A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position , velocity and acceleration . Servomotor is a closed-loop servo mechanism that uses position feedback to control its motion and final position .
-![servo motor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/photo%201.png)
+![servomotor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/servomotor.jfif)
 
 1. Resistors : The resistor is a passive electrical component to create resistance in the flow of electric current . In almost all electrical networks and electronic circuits they can be found . The resistance is measured in ohms . An ohm is the resistance that occurs when a current of one ampere passes through a resistor with a one volt drop across its terminals . 
 ![resistors](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/resistors.jfif)
