@@ -11,5 +11,20 @@ bottles then, moving on a conveyor belt, moving between two belts that move at a
    2) Internet sources - [Net source 1](https://patents.google.com/patent/US3905177)
                          [Net source 2](http://lazarcapper.com/Support/Guide/Capping)
 
+   3) Existing solutions to the problem -
+                                         a. Automatic Bottle Cap Tightening Machine
+                                         b. Semi Auto Screw Cap Sealing Machine Bottle Capping Machine
+                                         c. KOHSTAR automatic Capping Machine SK-40A electrical Bottle Capping Machine 
+                                         etc.
+
+   4) DIY projects -  [Net source 3](https://www.instructables.com/id/How-to-Bottle-Homemade-Brew/)
+
+   5) Components and subcomponents -
+|Electrical components|Mechanical components |
+|--|--|
+|Adrino board|Nuts and bolts|
+|Stepper motor|Linkages|
+|Servo motors|
+
 
 
