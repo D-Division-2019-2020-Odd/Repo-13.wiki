@@ -12,7 +12,7 @@ Users : Raghuraj sir .
 
 ## Bottle capping machine
 
-Need statement - A home foods outlet prepares soft drinks and stores them in plastic bottles . Because of increase in demand , the owner wishes to go for automatic bottle capping machine . 
+### Need statement - A home foods outlet prepares soft drinks and stores them in plastic bottles . Because of increase in demand , the owner wishes to go for automatic bottle capping machine . 
 
 
 Capping machines are used to secure the liquid present inside the bottle . Semi-automatic capping machines allow a single operator to perform routine activities quickly and accurately . These machines help with both placement and packaging . This is a kind of machine automatically tightens the caps present over the bottle and helps for protecting soft-drinks , etc. . By which we can carry them safely from one place to another place . It plays a very major role in beverage industries and even for household purpose .  
