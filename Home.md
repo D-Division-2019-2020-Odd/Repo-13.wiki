@@ -19,4 +19,5 @@ Capping machines are used to secure the liquid present inside the bottle . Semi-
 
 ![image3](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/bottle1.jfif) ![image4](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/bottle2.jfif)
 
-Capping machines can be manufactured in several different ways to handle the cap and bottle combination to be used on a packaging line. Of course almost any capping machine can be built to run production semi-automatically or automatically.  The operation of each type of capping machine will differ as to the method used to tigh
+Capping machines can be manufactured in several different ways to handle the cap and bottle combination to be used on a packaging line. Of course almost any capping machine can be built to run production semi-automatically or automatically.  The operation of each type of capping machine will differ as to the method used to tighten or seal the closures .
+
