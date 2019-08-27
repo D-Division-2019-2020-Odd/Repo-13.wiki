@@ -4,7 +4,7 @@ bottles then, moving on a conveyor belt, moving between two belts that move at a
 
 ## Information sources -
     
-  * Youtube vedios - [Vedio 1](https://www.youtube.com/watch?v=Z68ClAJeXmg&feature=youtu.be)
+  * Youtube videos - [Video 1](https://www.youtube.com/watch?v=Z68ClAJeXmg&feature=youtu.be)
                         [Vedio 2](https://www.youtube.com/watch?v=FcOKZ8YvueA)
                         [Vedio 3](https://www.youtube.com/watch?v=gQdrkoLHAHA)
    
