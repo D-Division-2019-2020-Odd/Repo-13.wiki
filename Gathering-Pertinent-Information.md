@@ -40,6 +40,7 @@ Arduino is an open-source platform used for building electronics projects. Ardui
 ![arduino board](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/adrino%20board.jfif)
 
 * Stepper Motor :
+
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps .
 
 ![stepper motor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/steppermotor.jfif)
