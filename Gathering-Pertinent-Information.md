@@ -39,11 +39,13 @@ Arduino is an open-source platform used for building electronics projects. Ardui
 
 ![arduino board](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/adrino%20board.jfif)
 
+
 * Stepper Motor :
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps .
 
 ![stepper motor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/steppermotor.jfif)
+
 
 * Servo Motors : 
 
@@ -51,11 +53,13 @@ A servomotor is a rotary actuator or linear actuator that allows for precise con
 
 ![servomotor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/servomotor.jfif)
 
+
 * Resistors : 
 
 The resistor is a passive electrical component to create resistance in the flow of electric current . In almost all electrical networks and electronic circuits they can be found . The resistance is measured in ohms . An ohm is the resistance that occurs when a current of one ampere passes through a resistor with a one volt drop across its terminals .
  
 ![resistors](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/resistors.jfif)
+
 
 * Gear motor : 
 
@@ -63,6 +67,7 @@ A gear motor is a specific type of electrical motor that is designed to produce 
 maintaining a low horsepower , or low speed, motor output . Gear motors can be found in many different applications , and are probably used in many devices in your home .
 
 ![gearmotor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/gearmotor.jfif)
+
 
 
 ## Mechanical components - 
@@ -73,11 +78,13 @@ maintaining a low horsepower , or low speed, motor output . Gear motors can be f
 
 ![nuts and bolts](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/nuts%20and%20bolts.jfif)
 
+
 * Linkages -
 
 Mechanical linkages are usually designed to transform a given input force and movement into a desired output force and movement. The ratio of the output force to the input force is known as the mechanical advantage of the linkage, while the ratio of the input speed to the output speed is known as the speed ratio.
 
 ![linkages](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/220px-Linkage_spacial_3DOFL.gif)
+
 
 
 ## Discription on vedios -
