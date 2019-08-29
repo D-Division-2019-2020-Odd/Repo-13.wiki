@@ -102,9 +102,13 @@ This vedio shows fully automatic capping machine . This machine is physically sm
 
 ![vedio 2](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(4).png)
 
+
 ### Vedio 3 - 
             
  This machine is fully automatic screw capping machine . This machine contains a large amount of caps placed in it , these caps are arranged in such a way that they directly go and fall on the water bottle through a conveyer belt. Below this component there is one more conveyer belt containing large amount of water bottles moving on it . As the cap falls on the bottle the conveyer belt takes the water bottle to another component where the capping is done . This machine is very large and very difficult to move from one place to another , because this machine is completely made of metal .
+
+![vedio 3](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(6).png)
+
 
 ## As we can see in this vedio , we see different kinds of bottle capping machine (semi automatic , fully automatic ) which uses different components and techniques nut all the machine use a common mechanism i.e. rotatary motion .  
 
