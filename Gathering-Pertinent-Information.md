@@ -95,9 +95,12 @@ This vedio shows arduino automatic water bottle filler capper . This machine is 
 
 ![vedio 1](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(2).png)
 
+
 ### Vedio 2 -
               
 This vedio shows fully automatic capping machine . This machine is physically small and completely metal plated . Where in the user needs to place cap on the water bottle , and place the water bottle on the machine and then press the start button so that the machine starts rotating to cap the bottle . Usually these machines have four switches where we can set the power of the motor , Diameter of the bottle cap , and a start switches . These machines are more efficient than manually operated machines because this machine can caps arround 150 bottles per minute . Materials used are motors , potentiometer , arduino kit , resistors etc. .
+
+![vedio 2](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(4).png)
 
 ### Vedio 3 - 
             
