@@ -67,6 +67,8 @@ maintaining a low horsepower , or low speed, motor output . Gear motors can be f
 
  A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.
 
+![nuts and bolts](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/nuts%20and%20bolts.jfif)
+
 * Linkages -
 
 Mechanical linkages are usually designed to transform a given input force and movement into a desired output force and movement. The ratio of the output force to the input force is known as the mechanical advantage of the linkage, while the ratio of the input speed to the output speed is known as the speed ratio.
