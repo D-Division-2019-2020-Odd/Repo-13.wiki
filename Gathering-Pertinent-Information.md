@@ -19,17 +19,13 @@ bottles then, moving on a conveyor belt, moving between two belts that move at a
 
  * Components and subcomponents ---
 
-Electrical components -
-1. Arduino board 
-1. Stepper motor
-1. Servo motors
-1. Resistors 
-1. Gear motor etc.
-
-Mechanical components - 
-1. Nuts and Bolts 
-1. Linkages etc.
-
+|Electrical components|Mechanical components|
+|---------------------|---------------------|
+|Arduino board |Nuts and Bolts|
+|Stepper motor| Linkages etc.|
+|Servo motors|
+|Resistors |
+|Gear motor etc.|
 
 ### Mechanism and working of parts - 
 
@@ -49,9 +45,23 @@ Mechanical components -
 maintaining a low horsepower , or low speed, motor output . Gear motors can be found in many different applications , and are probably used in many devices in your home .
 ![gearmotor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/gearmotor.jfif)
 
-|ClNo|Item|
-|----|----|
-| 1  |Resistor|
+## Discription on vedios -
+
+### Vedio 1 -
+            
+This vedio shows arduino automatic water bottle filler capper . This machine is small in size and portable . Basically the water bottle with cap placed on it moves on the conveyer belt which is connected to arduino board where the conveyer belt can be controlled the bottle which is at one end moves on the conveyer belt and comes in the middle where in the cap of the bottle is removed by the machine in order to fill the water . After this process is done the bottle cap is being automatically capped on the bottle without any manual work done by user . This machine contains switch to turn the machine on and off with LED lights to indicate , and there is the settings which to select the size of the bottle Materials used to make this machine - Motors (DC or STEPPER motors ) , Relays , Ultrasonic distance sensorLED's Push buttons , on off switch , Solonoid valve ,Potentiometer , Nine volt battery for arduino , 12v supply of motor , Arduino kit , Resistors ets. .
+
+### Vedio 2 -
+              
+This vedio shows fully automatic capping machine . This machine is physically small and completely metal plated . Where in the user needs to place cap on the water bottle , and place the water bottle on the machine and then press the start button so that the machine starts rotating to cap the bottle . Usually these machines have four switches where we can set the power of the motor , Diameter of the bottle cap , and a start switches . These machines are more efficient than manually operated machines because this machine can caps arround 150 bottles per minute . Materials used are motors , potentiometer , arduino kit , resistors etc. .
+
+### Vedio 3 - 
+            
+ This machine is fully automatic screw capping machine . This machine contains a large amount of caps placed in it , these caps are arranged in such a way that they directly go and fall on the water bottle through a conveyer belt. Below this component there is one more conveyer belt containing large amount of water bottles moving on it . As the cap falls on the bottle the conveyer belt takes the water bottle to another component where the capping is done . This machine is very large and very difficult to move from one place to another , because this machine is completely made of metal .
+
+## As we can see in this vedio , we see different kinds of bottle capping machine (semi automatic , fully automatic ) which uses different components and techniques nut all the machine use a common mechanism i.e. rotatary motion .  
+
+               
 
 
   
