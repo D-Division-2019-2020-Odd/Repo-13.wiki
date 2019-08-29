@@ -73,6 +73,8 @@ maintaining a low horsepower , or low speed, motor output . Gear motors can be f
 
 Mechanical linkages are usually designed to transform a given input force and movement into a desired output force and movement. The ratio of the output force to the input force is known as the mechanical advantage of the linkage, while the ratio of the input speed to the output speed is known as the speed ratio.
 
+![linkages](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/220px-Linkage_spacial_3DOFL.gif)
+
 
 ## Discription on vedios -
 
