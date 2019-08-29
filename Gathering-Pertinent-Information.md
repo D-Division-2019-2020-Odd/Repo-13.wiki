@@ -110,7 +110,14 @@ This video shows fully automatic capping machine . This machine is physically sm
 ![video 3](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(6).png)
 
 
-## As we can see in this video , we see different kinds of bottle capping machine (semi automatic , fully automatic ) which uses different components and techniques but all the machine use a common mechanism i.e. Rotatary motion .  
+## As we can see in this video , we see different kinds of bottle capping machine (semi automatic , fully automatic ) which uses different components and techniques but all the machine use a common mechanism i.e. Rotatary motion . 
+
+##  Why Do We Use Bottle Capping Machine.
+### 1)Well bottle capping can be done by any person irrespective of his age. But nowadays people use machines to cap the bottle. Normally we just have rotate the cap on the head of the bottle and then it is capped.
+2)But capping bottles manually takes a lot of time when the quantity is large. If there are two to three bottles then any one can cap it within seconds. But when there are thousands of bottles and we dont have time to complete the works there we find machines to do our work in time.
+3)Machines are nowadays necessity for us to complete our work fast. In same bottle capping machine helps us to cap the bottles within minutes and when I say within minutes I mean a large number of bottles in less time.
+4)Usually a semi-automatic machine can cap around 90-300 bottles per minute. Wherein fully automatic machines can cap around 400-1000 bottles per minute.
+## **This Is Why We Need Bottle Capping Machine**     
 
                
 
