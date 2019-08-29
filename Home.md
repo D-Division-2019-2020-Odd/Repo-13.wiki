@@ -4,7 +4,7 @@
 
 ## TEAM-13
 
-### Designers: Deepak, Praful, Vishnu teja , Pradyumna .
+### Designers: Praful, Pradyumna, Deepak, Vishnu.
 
 ### Clients : Raghuraj sir .
 
