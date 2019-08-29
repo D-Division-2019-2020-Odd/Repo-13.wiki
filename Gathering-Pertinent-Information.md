@@ -46,16 +46,19 @@ A stepper motor or step motor or stepping motor is a brushless DC electric motor
 ![stepper motor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/steppermotor.jfif)
 
 * Servo Motors : 
+
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position , velocity and acceleration . Servomotor is a closed-loop servo mechanism that uses position feedback to control its motion and final position .
 
 ![servomotor](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/servomotor.jfif)
 
 * Resistors : 
+
 The resistor is a passive electrical component to create resistance in the flow of electric current . In almost all electrical networks and electronic circuits they can be found . The resistance is measured in ohms . An ohm is the resistance that occurs when a current of one ampere passes through a resistor with a one volt drop across its terminals .
  
 ![resistors](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/resistors.jfif)
 
 * Gear motor : 
+
 A gear motor is a specific type of electrical motor that is designed to produce high torque while 
 maintaining a low horsepower , or low speed, motor output . Gear motors can be found in many different applications , and are probably used in many devices in your home .
 
