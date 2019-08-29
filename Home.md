@@ -2,13 +2,13 @@
  
 ## ENGINEERING EXPLORATION 
 
-### TEAM-13
+## TEAM-13
 
-Designers: Deepak, Praful, Vishnu teja , Pradyumna .
+### Designers: Deepak, Praful, Vishnu teja , Pradyumna .
 
-Clients : Raghuraj sir .
+### Clients : Raghuraj sir .
 
-Users : Raghuraj sir . 
+### Users : Raghuraj sir . 
 
 ## Bottle capping machine
 
