@@ -87,7 +87,7 @@ Mechanical linkages are usually designed to transform a given input force and mo
 
 
 
-## Discription on vedios -
+## Discription on videos -
 
 ### Video 1 -
             
