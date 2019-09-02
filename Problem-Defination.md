@@ -16,20 +16,40 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |5.|What should be the maximum budget of the machine?| -Maximum of Rs.4000 |*|||
 |6.|Where is this machine used ?| -In industries||*||
 |7.|Should the machine have the facility to put the cap on its own ?| -Yes , it should |*|||
-|8.|Should there be a conveyor belt to move to the bottle near the capping machine? |||*||
+|8.|Should there be a conveyor belt to move to the bottle near the capping machine? | -Yes .||*||
 |9.|Should the capping machine start rotating when the bottle is detected ?| -Yes . |*|||
 |10.|Should the machine to run on electricity or battery? |-Electricity ||*||
 
 
- ### We listed out the Client's objectives as follows -
+ ### We listed out the objectives of the machine as follows -
 
 
-|sl.No.|Objectives|
+|Sl.No.|Objectives|
 |------|----------|
 |1.|User friendly|
 |2.|Any colour|
 |3.|Industrial purpose|
 |4.|Stable|
 |5.|Automatic|
+
+
+### And some of the Client's constraints are -
+
+
+|Sl no.|Constraints |
+|------|------------|
+|1.|The total expenditure for the machine should not exceed than Rs.4000|
+|2.|The machine should be fully automatic .|
+
+
+
+### And some of the funtions of the machine should be -
+
+|Sl.no|Functions|
+|-----|---------|
+|1.|The machine should run on electricity  . |
+|2.|The machine should have conveyer belt to move the bottle .|
+|3.|The machine should tighten the plastic caps to the bottle .|
+|4.| The machine should be able to put the caps automatically to the bottle .|
 
 
