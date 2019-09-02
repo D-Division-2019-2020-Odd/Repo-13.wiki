@@ -2,6 +2,9 @@
 
 Ans) It is a machine which tightens screw caps in order to protect the quality and safety of your product . 
 
+ ![image4](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/bottle2.jfif)
+
+Questions divided categories -  
 
  
 |Sl no. |Questions |Answers | Constraints |functions |Objectives| 
