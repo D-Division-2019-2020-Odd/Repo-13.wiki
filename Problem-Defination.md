@@ -19,3 +19,17 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |8.|Should there be a conveyor belt to move to the bottle near the capping machine? |||*||
 |9.|Should the capping machine start rotating when the bottle is detected ?| -Yes . |*|||
 |10.|Should the machine to run on electricity or battery? |-Electricity ||*||
+
+
+ ### We listed out the Client's objectives as follows -
+
+
+|sl.No.|Objectives|
+|------|----------|
+|1.|User friendly|
+|2.|Any colour|
+|3.|Industrial purpose|
+|4.|Stable|
+|5.|Automatic|
+
+
