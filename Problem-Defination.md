@@ -27,10 +27,27 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |Sl.No.|Objectives|
 |------|----------|
 |1.|User friendly|
-|2.|Any colour|
+|2.|Safety|
 |3.|Industrial purpose|
 |4.|Stable|
 |5.|Automatic|
+|6.|Cost efficient |
+
+### Comparison chart for the objectives - 
+
+
+|***|Stable|Automatic|User friendly|Safety|Cost efficient |Total|
+|---|------|---------|-------------|------|---------------|-----|
+|Stable|***|1|1|1|1| = 4|
+|Automatic|0|***|0|0|1| = 1|
+|User friendly|0|1|***|0|1| =2|
+|Safety|0|1|1|***|1| = 3|
+|Cost efficient|0|0|0|0|***| = 0|
+
+
+### Problem definition version 1 ->
+
+                                   
 
 
 ### And some of the Client's constraints are -
@@ -42,6 +59,8 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |2.|The machine should be fully automatic .|
 
 
+### Problem definition version 2 ->
+
 
 ### And some of the funtions of the machine should be -
 
@@ -51,5 +70,10 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |2.|The machine should have conveyer belt to move the bottle .|
 |3.|The machine should tighten the plastic caps to the bottle .|
 |4.| The machine should be able to put the caps automatically to the bottle .|
+
+
+## Problem definition version 3 (final) ->
+
+                                          
 
 
