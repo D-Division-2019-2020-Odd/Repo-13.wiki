@@ -53,8 +53,8 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |Sl no.|Constraints |
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
-|2.|The machine should be of dimensions 2ftx2ftx2f|
-|3.|Machine should have the facility to adjust and put the cap on its own|
+|2.|The machine should be of dimensions 2ftx2ftx2ft.|
+|3.|Machine should have the facility to adjust and put the cap on its own.|
 |4.|Machine should not make any damage to bottle.|
 
 
@@ -64,9 +64,9 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 
 |Sl.no|Functions|
 |-----|---------|
-|1.|The machine should run on electricity  . |
-|2.|The machine should tighten the plastic caps to the bottle .|
-|3.| The machine should be able to detect the bottle .|
+
+|1.|The machine should tighten the plastic caps to the bottle .|
+|2.| The machine should be able to detect the bottle .|
 
 
 ## Problem definition version 3 (final) ->
