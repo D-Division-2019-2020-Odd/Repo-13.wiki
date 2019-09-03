@@ -52,8 +52,8 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |Sl no.|Constraints |
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
-|2.|The machine should be of dimensions 2ft*2ft*2ft
-|3.|
+|2.|The machine should be of dimensions 2ft*2ft*2f|
+|3.|machine should have the facility to adjust and put the cap on its own|
 
 
 ### Problem definition version 2 ->
