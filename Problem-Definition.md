@@ -36,13 +36,13 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 ### Comparison chart for the objective - 
 
 
-|GOALS -|Stable|Automatic|User friendly|Safety|Cost efficient |Total|
-|-------|------|---------|-------------|------|---------------|-----|
+|GOALS -|Stable|Automatic|User friendly|Safety|Portable |Total|
+|-------|------|---------|-------------|------|---------|-----|
 |Stable|***|1|1|1|1| = 4|
 |Automatic|0|***|0|0|1| = 1|
 |User friendly|0|1|***|0|1| = 2|
 |Safety|0|1|1|***|1| = 3|
-|Cost efficient|0|0|0|0|***| = 0|
+|Portable|0|0|0|0|***| = 0|
 
 
 ## Problem definition version 1 ->
