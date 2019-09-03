@@ -16,7 +16,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |5.|What should be the maximum budget of the machine?| -Maximum of Rs.4000 |*|||
 |6.|Where is this machine used ?| -In industries||*||
 |7.|Should the machine have the facility to adjust and put the cap on its own ?| -Yes , it should |*|||
-|8.|whether the machine should detect the bottle ?| -Yes . |*|||
+|8.|whether the machine should detect the bottle ?| -Yes . ||*||
 |9.|Should the machine run on electricity or battery? |-Electricity ||*||
 
 
@@ -52,7 +52,8 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |Sl no.|Constraints |
 |------|------------|
 |1.|The total expenditure for the machine should not exceed than Rs.4000|
-|2.|The machine should be fully automatic .|
+|2.|The machine should be of dimensions 2ft*2ft*2ft
+|3.|
 
 
 ### Problem definition version 2 ->
