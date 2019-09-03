@@ -16,7 +16,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |5.|What should be the maximum budget of the machine?| -Maximum of Rs.4000 |*|||
 |6.|Where is this machine used ?| -In industries||*||
 |7.|Should the machine have the facility to adjust and put the cap on its own ?| -Yes , it should |*|||
-|8.|Should the capping machine start rotating when the bottle is detected ?| -Yes . |*|||
+|8.|whether the machine should detect the bottle ?| -Yes . |*|||
 |9.|Should the machine run on electricity or battery? |-Electricity ||*||
 
 
