@@ -28,19 +28,18 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |1.|User friendly|
 |2.|Safety|
 |3.|Stable|
-|4.|Automatic|
-|5.|Portable|
-|6.|Any type of bottle|
-|7.|Of any color|
-|8.|Commercial|
+|4.|Portable|
+|5.|Any type of bottle|
+|6.|Of any color|
+|7.|Commercial|
 
 ### Pair wise Comparison chart - 
 
 
-|GOALS -|Stable|Automatic|User friendly|Safety|Portable |Total|
-|-------|------|---------|-------------|------|---------|-----|
+|GOALS -|Stable|Commercial|User friendly|Safety|Portable |Total|
+|-------|------|----------|-------------|------|---------|-----|
 |Stable|***|1|1|1|1| = 4|
-|Automatic|0|***|0|0|1| = 1|
+|Commercial|0|***|0|0|1| = 1|
 |User friendly|0|1|***|0|1| = 2|
 |Safety|0|1|1|***|1| = 3|
 |Portable|0|0|0|0|***| = 0|
@@ -70,6 +69,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |-----|---------|
 |1.|The machine should tighten the plastic caps to the bottle .|
 |2.| The machine should be able to detect the bottle .|
+|3.|The machine should work automatically.|
 
 
 ## Problem definition version 3 (final) ->
