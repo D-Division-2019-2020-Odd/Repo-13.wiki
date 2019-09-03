@@ -29,6 +29,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |2.|Safety|
 |3.|Stable|
 |4.|Automatic|
+|5.|Portable|
 
 ### Comparison chart for the objective - 
 
