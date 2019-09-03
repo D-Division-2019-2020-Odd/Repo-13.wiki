@@ -64,7 +64,6 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 
 |Sl.no|Functions|
 |-----|---------|
-
 |1.|The machine should tighten the plastic caps to the bottle .|
 |2.| The machine should be able to detect the bottle .|
 
