@@ -70,6 +70,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |1.|The machine should tighten the plastic caps to the bottle .|
 |2.| The machine should be able to detect the bottle .|
 |3.|The machine should work automatically.|
+|4.|It should give the sound or light notification after completion of capping.|
 
 
 ## Problem definition version 3 (final) ->
