@@ -58,6 +58,8 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |3.|Diameter of the bottle cap should not be more than 29mm.|
 |4.|Weight of the machine should not be more than 3kg.|
 |5.|It should be table mounted.|
+|6.|Machine should cap one bottle per minute.|
+|7.|Volume of the bottle should be half litre .|    
 
 ### Problem definition version 2 ->
 ### Build an automatic machine which caps the bottle and tightens it . The machine should be built in such a way that it should be user friendly , and it should be stable and it should reduce the human efforts . And it should be even built in order that it should also be helpful to industries and it should be safe to use . And even the total expenditure for the machine should not exceed then Rs.4000  . And even the machine should be fully automatic such a way that the conveyor belt should stop when the bottle is detected under the machine . So build a prototype for this machine ???
