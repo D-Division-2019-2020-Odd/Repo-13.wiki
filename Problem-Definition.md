@@ -67,7 +67,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |1.|The machine should run on electricity  . |
 |2.|The machine should have conveyor belt to move the bottle .|
 |3.|The machine should tighten the plastic caps to the bottle .|
-|4.| The machine should be able to put the caps automatically to the bottle .|
+|4.| The machine should be able to close the caps automatically on the bottle .|
 
 
 ## Problem definition version 3 (final) ->
