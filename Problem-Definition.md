@@ -18,7 +18,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |7.|Should the machine have the facility to adjust and put the cap on its own ?| -Yes , it should |*|||
 |8.|Should there be a conveyor belt to move to the bottle near the capping machine? | -Yes .||*||
 |9.|Should the capping machine start rotating when the bottle is detected ?| -Yes . |*|||
-|10.|Should the machine to run on electricity or battery? |-Electricity ||*||
+|10.|Should the machine run on electricity or battery? |-Electricity ||*||
 
 
  ### We listed out the objectives of the machine as follows -
