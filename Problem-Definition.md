@@ -67,7 +67,9 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |1.|The machine should tighten the plastic caps to the bottle .|
 |2.| The machine should be able to detect the bottle .|
 |3.|It should give the sound or light notification after completion of capping.|
-|4.|
+|4.|it should the hold the bottle till the cap is tightened.|
+|5.|it should stop capping after certain degree of rotation.|
+|6.|it should adjust itself for next capping.|
 
 ## Problem definition version 3 (final) ->
 ### Build an automatic machine which caps the bottle and tightens it . The machine should be built in such a way that it should be user friendly , and it should be stable and it should reduce the human efforts . And it should be even built in order that it should also be helpful to industries and it should be safe to use . And even the total expenditure for the machine should not exceed then Rs.8000  . And even the machine should be fully automatic such a way that the conveyor belt should stop when the bottle is detected under the machine . And the machine should run on electricity , it should tighten the bottle in such a way that the liquid shouldn't fall out from the bottle , And the machine should be able to put the caps onto the bottle . So these are the client's needs , so build a prototype for this machine ???
