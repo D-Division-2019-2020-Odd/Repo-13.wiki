@@ -87,18 +87,18 @@ Mechanical linkages are usually designed to transform a given input force and mo
 
 
 
-## Discription on videos -
+## Description on videos -
 
 ### Video 1 -
             
-This video shows arduino automatic water bottle filler capper . This machine is small in size and portable . Basically the water bottle with cap placed on it moves on the conveyer belt which is connected to arduino board where the conveyer belt can be controlled the bottle which is at one end moves on the conveyer belt and comes in the middle where in the cap of the bottle is removed by the machine in order to fill the water . After this process is done the bottle cap is being automatically capped on the bottle without any manual work done by user . This machine contains switch to turn the machine on and off with LED lights to indicate , and there is the settings which to select the size of the bottle Materials used to make this machine - Motors (DC or STEPPER motors ) , Relays , Ultrasonic distance sensorLED's Push buttons , on off switch , Solonoid valve ,Potentiometer , Nine volt battery for arduino , 12v supply of motor , Arduino kit , Resistorsets. .
+This video shows arduino automatic water bottle filler caper . This machine is small in size and portable . Basically the water bottle with cap placed on it moves on the conveyor belt which is connected to arduino board where the conveyer belt can be controlled the bottle which is at one end moves on the conveyor belt and comes in the middle where in the cap of the bottle is removed by the machine in order to fill the water . After this process is done the bottle cap is being automatically capped on the bottle without any manual work done by user . This machine contains switch to turn the machine on and off with LED lights to indicate , and there is the settings which to select the size of the bottle Materials used to make this machine - Motors (DC or STEPPER motors ) , Relays , Ultrasonic distance sensorLED's Push buttons , on off switch , Solonoid valve ,Potentiometer , Nine volt battery for arduino , 12v supply of motor , Arduino kit , Resistor sets. .
 
 ![video 1](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(2).png)
 
 
 ### Video 2 -
               
-This video shows fully automatic capping machine . This machine is physically small and completely metal plated . Where in the user needs to place cap on the water bottle , and place the water bottle on the machine and then press the start button so that the machine starts rotating to cap the bottle . Usually these machines have four switches where we can set the power of the motor , Diameter of the bottle cap , and a start switches . These machines are more efficient than manually operated machines because this machine can caps arround 150 bottles per minute . Materials used are motors , potentiometer , arduino kit , resistors etc. .
+This video shows fully automatic capping machine . This machine is physically small and completely metal plated . Where in the user needs to place cap on the water bottle , and place the water bottle on the machine and then press the start button so that the machine starts rotating to cap the bottle . Usually these machines have four switches where we can set the power of the motor , Diameter of the bottle cap , and a start switches . These machines are more efficient than manually operated machines because this machine can caps around 150 bottles per minute . Materials used are motors , potentiometer , arduino kit , resistors etc. .
 
 ![video 2](https://github.com/D-Division-2019-2020-Odd/Repo-13/blob/master/Screenshot%20(4).png)
 
