@@ -30,6 +30,8 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |3.|Stable|
 |4.|Automatic|
 |5.|Portable|
+|6.|any type of bottle|
+|7.|of any color|
 
 ### Comparison chart for the objective - 
 
