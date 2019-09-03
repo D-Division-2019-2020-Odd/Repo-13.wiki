@@ -59,7 +59,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 
 
 ### Problem definition version 2 ->
-### Build an automatic machine which caps the bottle and tightens it . The machine should be built in such a way that it should be user friendly , and it should be stable and it should reduce the human efforts . And it should be even built in order that it should also be helpfull to industries and it should be safe to use . And even the total expenditure for the machine should not exceed then Rs.8000  . And even the machine should be fully automatic shuch a way that the conveyer belt should stop when the bottle is detected under the machine . So build a prototype for this machine ???
+### Build an automatic machine which caps the bottle and tightens it . The machine should be built in such a way that it should be user friendly , and it should be stable and it should reduce the human efforts . And it should be even built in order that it should also be helpful to industries and it should be safe to use . And even the total expenditure for the machine should not exceed then Rs.8000  . And even the machine should be fully automatic shuch a way that the conveyer belt should stop when the bottle is detected under the machine . So build a prototype for this machine ???
 ### And some of the funtions of the machine should be -
 
 |Sl.no|Functions|
