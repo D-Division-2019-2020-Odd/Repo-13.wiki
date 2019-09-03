@@ -12,7 +12,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |1.|What do you want that machine to do ?| -It should be able cap water bottles tightly .|||*|
 |2.|What types of cap should it fit on the bottle ?| -Plastic|*|||
 |3.|What should be the type of your machine (manual,automatic,semiautomatic)?| -Automatic|||*|
-|4.|What should be the dimensions of the machine? | -Maximum size 2ftx2ftx2ft |||*|
+|4.|What should be the dimensions of the machine? | -Maximum size 2ftx2ftx2ft |*|||
 |5.|What should be the maximum budget of the machine?| -Maximum of Rs.8000 |*|||
 |6.|Where is this machine used ?| -In industries||*||
 |7.|Should the machine have the facility to adjust and put the cap on its own ?| -Yes , it should |*|||
