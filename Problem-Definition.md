@@ -51,7 +51,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 
 |Sl no.|Constraints |
 |------|------------|
-|1.|The total expenditure for the machine should not exceed than Rs.8000|
+|1.|The total expenditure for the machine should not exceed than Rs.4000|
 |2.|The machine should be fully automatic .|
 
 
