@@ -33,7 +33,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |5.|Automatic|
 |6.|Cost efficient |
 
-### Comparison chart for the objectives - 
+### Comparison chart for the objective - 
 
 
 |GOALS -|Stable|Automatic|User friendly|Safety|Cost efficient |Total|
