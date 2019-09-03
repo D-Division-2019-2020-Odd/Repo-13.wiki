@@ -13,7 +13,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |2.|What types of cap should it fit on the bottle ?| -Plastic||*||
 |3.|What should be the type of your machine (manual,automatic,semiautomatic)?| -Automatic|*|||
 |4.|What should be the dimensions of the machine? | -Maximum size 2ftx2ftx2ft |||*|
-|5.|What should be the maximum budget of the machine?| -Maximum of Rs.4000 |*|||
+|5.|What should be the maximum budget of the machine?| -Maximum of Rs.8000 |*|||
 |6.|Where is this machine used ?| -In industries||*||
 |7.|Should the machine have the facility to put the cap on its own ?| -Yes , it should |*|||
 |8.|Should there be a conveyor belt to move to the bottle near the capping machine? | -Yes .||*||
@@ -54,7 +54,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 
 |Sl no.|Constraints |
 |------|------------|
-|1.|The total expenditure for the machine should not exceed than Rs.4000|
+|1.|The total expenditure for the machine should not exceed than Rs.8000|
 |2.|The machine should be fully automatic .|
 
 
