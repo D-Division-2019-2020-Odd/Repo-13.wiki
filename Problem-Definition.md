@@ -18,7 +18,7 @@ Ans) It is a machine which tightens screw caps in order to protect the quality a
 |7.|Should the machine have the facility to adjust and put the cap on its own ?| -Yes , it should |*|||
 |8.|whether the machine should detect the bottle ?| -Yes . ||*||
 |9.|Should the machine run on electricity or battery? |-Electricity ||*||
-
+|10.|what should be the weight of the bottle? | not more than 3kg. |*|||
 
  ### We listed out the objectives of the machine as follows -
 
